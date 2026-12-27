@@ -1,0 +1,29 @@
+{
+  "title": "示例消融实验计划",
+  "factors": {
+    "method": ["baseline", "method_b", "ablation_a"],
+    "dataset": ["easy", "hard"]
+  },
+  "seeds": [1, 2, 3],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "方法 B 在 hard 数据集上优于基线",
+      "treatment": {"method": "method_b"},
+      "baseline": {"method": "baseline"},
+      "on": {"dataset": "hard"}
+    },
+    {
+      "id": "C2",
+      "statement": "去掉模块 A 后性能下降",
+      "treatment": {"method": "ablation_a"},
+      "baseline": {"method": "method_b"},
+      "on": {"dataset": "hard"}
+    }
+  ],
+  "budget": {
+    "cost_per_run": 2.0,
+    "limit": 30,
+    "unit": "GPU-hours"
+  }
+}

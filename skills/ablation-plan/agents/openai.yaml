@@ -1,0 +1,4 @@
+interface:
+  display_name: "AblationPlan"
+  short_description: "Plan ablation/baseline experiment matrices and budgets"
+  default_prompt: "Use $ablation-plan to turn my factors, seeds, claims, and budget into a complete run matrix, check claim coverage, and flag over-budget plans."

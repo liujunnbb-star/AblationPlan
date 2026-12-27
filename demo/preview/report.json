@@ -1,0 +1,212 @@
+{
+  "summary": {
+    "runs": 18,
+    "errors": 0,
+    "warnings": 1,
+    "infos": 0,
+    "claims": 2,
+    "valid_claims": 2,
+    "total_cost": 36.0,
+    "unit": "GPU-hours",
+    "budget_limit": 30.0
+  },
+  "factors": {
+    "method": [
+      "baseline",
+      "method_b",
+      "ablation_a"
+    ],
+    "dataset": [
+      "easy",
+      "hard"
+    ]
+  },
+  "seeds": [
+    "1",
+    "2",
+    "3"
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "方法 B 在 hard 数据集上优于基线",
+      "treatment": {
+        "method": "method_b"
+      },
+      "baseline": {
+        "method": "baseline"
+      },
+      "on": {
+        "dataset": "hard"
+      }
+    },
+    {
+      "id": "C2",
+      "statement": "去掉模块 A 后性能下降",
+      "treatment": {
+        "method": "ablation_a"
+      },
+      "baseline": {
+        "method": "method_b"
+      },
+      "on": {
+        "dataset": "hard"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "R0001",
+      "seed": "1",
+      "method": "baseline",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0002",
+      "seed": "2",
+      "method": "baseline",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0003",
+      "seed": "3",
+      "method": "baseline",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0004",
+      "seed": "1",
+      "method": "baseline",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0005",
+      "seed": "2",
+      "method": "baseline",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0006",
+      "seed": "3",
+      "method": "baseline",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0007",
+      "seed": "1",
+      "method": "method_b",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0008",
+      "seed": "2",
+      "method": "method_b",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0009",
+      "seed": "3",
+      "method": "method_b",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0010",
+      "seed": "1",
+      "method": "method_b",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0011",
+      "seed": "2",
+      "method": "method_b",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0012",
+      "seed": "3",
+      "method": "method_b",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0013",
+      "seed": "1",
+      "method": "ablation_a",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0014",
+      "seed": "2",
+      "method": "ablation_a",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0015",
+      "seed": "3",
+      "method": "ablation_a",
+      "dataset": "easy",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0016",
+      "seed": "1",
+      "method": "ablation_a",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0017",
+      "seed": "2",
+      "method": "ablation_a",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    },
+    {
+      "run_id": "R0018",
+      "seed": "3",
+      "method": "ablation_a",
+      "dataset": "hard",
+      "cost": 2.0,
+      "status": "planned"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "WARN",
+      "code": "OVER_BUDGET",
+      "claim": null,
+      "message": "estimated cost 36 GPU-hours exceeds limit 30",
+      "hint": "Reduce runs, seeds, or factor levels, or raise the budget."
+    }
+  ]
+}
